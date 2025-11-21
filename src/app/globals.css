@@ -93,6 +93,51 @@
     --sidebar-border: 335 20% 28%; /* Darker Pink Border */
     --sidebar-ring: 140 45% 50%; /* Ring based on darker pastel green */
   }
+
+  .night {
+    --background: 0 0% 0%; /* Pure Black */
+    --foreground: 0 100% 50%; /* Pure Red */
+
+    --card: 0 0% 5%; /* Very Dark Grey */
+    --card-foreground: 0 100% 50%; /* Pure Red */
+
+    --popover: 0 0% 5%; /* Very Dark Grey */
+    --popover-foreground: 0 100% 50%; /* Pure Red */
+
+    --primary: 0 100% 50%; /* Pure Red */
+    --primary-foreground: 0 0% 0%; /* Black */
+
+    --secondary: 0 100% 20%; /* Dark Red */
+    --secondary-foreground: 0 100% 50%; /* Pure Red */
+
+    --muted: 0 0% 10%; /* Dark Grey */
+    --muted-foreground: 0 100% 30%; /* Dim Red */
+
+    --accent: 0 100% 50%; /* Pure Red */
+    --accent-foreground: 0 0% 0%; /* Black */
+
+    --destructive: 0 100% 50%; /* Pure Red */
+    --destructive-foreground: 0 0% 0%; /* Black */
+
+    --border: 0 100% 20%; /* Dark Red Border */
+    --input: 0 0% 10%; /* Dark Grey */
+    --ring: 0 100% 50%; /* Pure Red */
+
+    --chart-1: 0 100% 50%;
+    --chart-2: 0 100% 40%;
+    --chart-3: 0 100% 30%;
+    --chart-4: 0 100% 20%;
+    --chart-5: 0 100% 10%;
+
+    --sidebar-background: 0 0% 0%;
+    --sidebar-foreground: 0 100% 50%;
+    --sidebar-primary: 0 100% 50%;
+    --sidebar-primary-foreground: 0 0% 0%;
+    --sidebar-accent: 0 100% 50%;
+    --sidebar-accent-foreground: 0 0% 0%;
+    --sidebar-border: 0 100% 20%;
+    --sidebar-ring: 0 100% 50%;
+  }
 }
 
 @layer base {

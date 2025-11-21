@@ -14,21 +14,17 @@ export const LoopCounter: FC<LoopCounterProps> = ({ completed, total }) => {
   const remaining = Math.max(0, total - completed);
 
   return (
-    <Card className={cn(
-        "w-full max-w-64 sm:max-w-72 mt-6 sm:mt-8 shadow-lg border-accent/30",
-        "bg-background" // Added to make the card background white
-      )}>
-      <CardHeader className="p-3 bg-accent rounded-t-lg ">
-        <CardTitle className="text-center text-xl text-accent-foreground">Progress</CardTitle>
-      </CardHeader>
-      <CardContent className="p-4 text-center space-y-1">
-        <p className="text-md text-foreground">
-          Rounds Completed: <span className="font-bold text-accent">{completed} / {total}</span>
-        </p>
-        <p className="text-md text-foreground">
-          Remaining: <span className="font-bold text-accent">{remaining}</span>
-        </p>
-      </CardContent>
-    </Card>
+    <div className="flex flex-col items-center mt-6 sm:mt-8 w-full max-w-xs">
+      <div className="flex justify-between w-full text-sm font-medium text-foreground/80 mb-2 px-1">
+        <span>Round {completed + 1} of {total}</span>
+        <span>{remaining} remaining</span>
+      </div>
+      <div className="w-full h-2 bg-secondary rounded-full overflow-hidden">
+        <div
+          className="h-full bg-accent transition-all duration-500 ease-out"
+          style={{ width: `${(completed / total) * 100}%` }}
+        />
+      </div>
+    </div>
   );
 };
